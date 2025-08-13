@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IT Support Ticket System</title>
+<style>
+    body { font-family: Arial, sans-serif; }
+    form { margin-bottom: 20px; }
+    #printBtn { display: none; }
+</style>
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<h1>IT Support Ticket System</h1>
+
+<!-- Ticket Form -->
+<form id="ticketForm">
+    <h3>Create Ticket</h3>
+    <input type="text" id="name" placeholder="Your Name" required><br><br>
+    <input type="text" id="issue" placeholder="Describe your issue" required><br><br>
+    <select id="priority" required>
+        <option value="">Select Priority</option>
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+    </select><br><br>
+    <button type="submit">Create Ticket</button>
+</form>
+
+<!-- Search by Number -->
+<form id="searchByNumberForm">
+    <h3>Search by Ticket Number</h3>
+    <input type="text" id="searchNumber" placeholder="Enter Ticket Number" required>
+    <button type="submit">Search</button>
+</form>
+
+<!-- Search by Name -->
+<form id="searchByNameForm">
+    <h3>Search by Name</h3>
+    <input type="text" id="searchName" placeholder="Enter Name" required>
+    <button type="submit">Search</button>
+</form>
+
+<!-- Results -->
+<pre id="results"></pre>
+<button id="printBtn">Print Ticket</button>
